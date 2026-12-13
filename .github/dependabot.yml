@@ -1,0 +1,14 @@
+# Dependabot: латки для вразливих залежностей приходять запитами на злиття,
+# по одному на екосистему. Звичайні оновлення версій пакетів вимкнено
+# (open-pull-requests-limit: 0), щоб не було шуму; на латки безпеки це не впливає.
+version: 2
+updates:
+  - package-ecosystem: cargo
+    directory: "/"
+    schedule:
+      interval: weekly
+    open-pull-requests-limit: 0
+    groups:
+      security:
+        applies-to: security-updates
+        patterns: ["*"]
